@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Y!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="intro-screen" id="intro-screen" aria-live="polite">
+    <p class="intro-label">A birthday surprise is loading</p>
+    <div class="intro-count" id="intro-count">3</div>
+    <p class="intro-subtext">for Himanshi</p>
+  </div>
+
+  <div class="page-shell">
+    <div class="ambient ambient-left"></div>
+    <div class="ambient ambient-right"></div>
+    <div class="balloon-layer" aria-hidden="true">
+      <span class="balloon balloon-one"></span>
+      <span class="balloon balloon-two"></span>
+      <span class="balloon balloon-three"></span>
+      <span class="balloon balloon-four"></span>
+      <span class="balloon balloon-five"></span>
+      <span class="balloon balloon-six"></span>
+    </div>
+
+    <main class="birthday-card">
+      <p class="eyebrow">A little surprise made with love</p>
+      <h1>Happy Birthday, <span>Himanshi</span></h1>
+      <p class="lead">
+        Some people make life brighter just by being in it. You are one of those people,
+        and this little website exists for one reason: to make you smile on your special day.
+      </p>
+
+      <section class="surprise-panel" aria-labelledby="surprise-title">
+        <div>
+          <p class="panel-label">Birthday Surprise</p>
+          <h2 id="surprise-title">This page was made just to make you smile</h2>
+        </div>
+        <div class="surprise-grid">
+          <article class="time-box surprise-box">
+            <span>15 April</span>
+            <small>The day the world got prettier</small>
+          </article>
+          <article class="time-box surprise-box">
+            <span>One Click</span>
+            <small>And a little hidden message opens for you</small>
+          </article>
+          <article class="time-box surprise-box">
+            <span>For Himanshi</span>
+            <small>Made with warmth, memories, and a lot of affection</small>
+          </article>
+        </div>
+        <p class="surprise-note">
+          Not a countdown this time, just a small corner of the internet made specially for your birthday.
+        </p>
+      </section>
+
+      <section class="music-panel" aria-labelledby="music-title">
+        <div>
+          <p class="panel-label">Birthday Music</p>
+          <h2 id="music-title">Birthday Song for Himanshi</h2>
+        </div>
+        <div class="playlist-card">
+          <p class="card-title">One Perfect Pick</p>
+          <div class="playlist-list">
+            <a class="song-link featured-song" href="https://www.youtube.com/watch?v=2YS1f2mIXv4" target="_blank" rel="noreferrer">
+              <span class="song-name">Baar Baar Din Ye Aaye</span>
+              <span class="song-meta">Open the birthday song for the perfect classic vibe</span>
+            </a>
+          </div>
+          <p class="music-note">
+            Tap the song card to open it and dedicate it to Himanshi.
+          </p>
+        </div>
+      </section>
+
+      <section class="message-grid">
+        <article class="message-card">
+          <p class="card-title">For You</p>
+          <p>
+            I never knew an unexpected friendship could turn out to be this beautiful.
+            We met so suddenly, and on that first day we did not even talk, but after that,
+            every time we met and every time we talked, it never felt like our friendship was new.
+          </p>
+        </article>
+        <article class="message-card">
+          <p class="card-title">What I Feel</p>
+          <p>
+            It honestly felt like I had known you for a very long time.
+            I do not know why, but this friendship is truly very special to me.
+          </p>
+        </article>
+        <article class="message-card">
+          <p class="card-title">One Promise</p>
+          <p>
+            Aur main kabhi tujhe yeh kehne ka mauka na du,
+            "Himalay tere ghr ka khaana acha h" ... iykyk.
+          </p>
+        </article>
+      </section>
+
+      <button class="surprise-button" id="celebrate-button" type="button">Tap for a Surprise</button>
+      <p class="secret-message" id="secret-message" hidden>
+        Your friendship came unexpectedly, but it became something I truly value.
+        Happy Birthday, Himanshi. You are really special to me.
+      </p>
+    </main>
+
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
